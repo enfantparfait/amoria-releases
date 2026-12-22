@@ -22,11 +22,12 @@ Your music often lives in several places: folders on your PC, a server at home, 
 - **Your files.** Pick your music folders and Osonya reads the tracks, their details and their covers, then sorts them by albums and artists. Removing a folder never deletes a file.
 - **Your servers.** Connect Navidrome or Jellyfin, and their music shows up next to the music on your PC.
 - **Playlists and favorites.** Create playlists, import M3U files or export yours, and keep the tracks and albums you love close.
-- **Search and history.** Search, sort and filter the whole library, and find again what you listened to.
-- **A big player.** Click the cover in the player bar and it fills the window, in the colors of the sleeve.
+- **Search and history.** Search, sort and filter the whole library, and find again what you listened to, with your statistics over 7 days, 30 days or 1 year.
+- **A big player.** Click the cover in the player bar and it fills the window: mountains in the colors of the sleeve, and a sun that rises while the music plays.
 - **Lyrics.** The big player shows the ones saved in your files, or in an `.lrc` file next to the track. Nothing is looked up on the internet.
 - **Queue.** See the tracks to come, add some, move them or remove them. Osonya opens again on the same track, at the same second.
 - **Even volume.** Files that state their level (ReplayGain) play at a similar loudness.
+- **Equalizer.** Five bands, and ready-made settings such as “More bass” or “Clearer voice”.
 - **Music in the background.** Close the window and the music goes on, with an icon near the clock.
 
 | Supported        |                                          |
@@ -44,7 +45,7 @@ Your music often lives in several places: folders on your PC, a server at home, 
 
 ### Made yours
 
-- **Eight themes**, light and dark. In Nacre and Nacre nuit, the whole window follows the color of the sleeve.
+- **Nine themes**, light and dark. In Nacre, Nacre nuit and Paysage, the whole window follows the color of the sleeve.
 - **Several PCs.** Sign in with the same account and sync your playlists and favorites with a button.
 
 ## Install

@@ -21,9 +21,10 @@ Your music often lives in several places: folders on your PC, a server at home, 
 
 - **Your files.** Pick your music folders and Osonya reads the tracks, their details and their covers, then sorts them by albums and artists. Removing a folder never deletes a file.
 - **Your servers.** Connect Navidrome or Jellyfin, and their music shows up next to the music on your PC.
-- **Playlists and favorites.** Create playlists, import M3U files or export yours, and keep the tracks and albums you love close.
+- **Playlists and favorites.** Create playlists, import M3U files or export yours, and keep the tracks and albums you love close. Pick several tracks with Ctrl or Shift to file them all at once.
 - **Search and history.** Search, sort and filter the whole library, and find again what you listened to, with your statistics over 7 days, 30 days or 1 year.
-- **A big player.** Click the cover in the player bar and it fills the window: mountains in the colors of the sleeve, and a sun that rises while the music plays.
+- **A big player.** Click the cover in the player bar and it fills the window: mountains in the colors of the sleeve, and a sun that rises while the music plays. Press **F11** and it takes the whole screen, with the lyrics in large type.
+- **A mini player.** **Ctrl + M** shrinks Osonya to a small window that stays above the others.
 - **Lyrics.** The big player shows the ones saved in your files, or in an `.lrc` file next to the track. Nothing is looked up on the internet.
 - **Queue.** See the tracks to come, add some, move them or remove them. Osonya opens again on the same track, at the same second.
 - **Even volume.** Files that state their level (ReplayGain) play at a similar loudness.

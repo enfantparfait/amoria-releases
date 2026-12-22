@@ -24,6 +24,10 @@ Your music often lives in several places: folders on your PC, a server at home, 
 - **Playlists and favorites.** Create playlists, import M3U files or export yours, and keep the tracks and albums you love close.
 - **Search and history.** Search, sort and filter the whole library, and find again what you listened to.
 - **A big player.** Click the cover in the player bar and it fills the window, in the colors of the sleeve.
+- **Lyrics.** The big player shows the ones saved in your files, or in an `.lrc` file next to the track. Nothing is looked up on the internet.
+- **Queue.** See the tracks to come, add some, move them or remove them. Osonya opens again on the same track, at the same second.
+- **Even volume.** Files that state their level (ReplayGain) play at a similar loudness.
+- **Music in the background.** Close the window and the music goes on, with an icon near the clock.
 
 | Supported        |                                          |
 | :--------------- | :--------------------------------------- |
@@ -45,8 +49,8 @@ Your music often lives in several places: folders on your PC, a server at home, 
 
 ## Install
 
-1. Open the [latest release](../../releases/latest) and download the file ending in `-setup.exe`.
-2. Run it. If Windows says it protected your PC, choose **More info**, then **Run anyway**: the app does not have a paid certificate yet.
+1. Open the [latest release](../../releases/latest) and download **`Osonya-Installer.exe`**.
+2. Run it, and Nya, Osonya's mascot, sets everything up. If Windows says it protected your PC, choose **More info**, then **Run anyway**: the app does not have a paid certificate yet.
 3. Open the app and sign in with your email address. A code is sent to you, so there is no password to remember.
 4. In **Settings → Music**, choose **Add a folder** or **Add a server**.
 

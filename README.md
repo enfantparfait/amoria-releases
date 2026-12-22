@@ -52,7 +52,7 @@ Your music often lives in several places: folders on your PC, a server at home, 
 
 1. Open the [latest release](../../releases/latest) and download **`Osonya-Installer.exe`**.
 2. Run it, and Nya, Osonya's mascot, sets everything up. If Windows says it protected your PC, choose **More info**, then **Run anyway**: the app does not have a paid certificate yet.
-3. Open the app and sign in with your email address. A code is sent to you, so there is no password to remember.
+3. Open the app and create your account with a username, your email address and a password. A 6-digit code confirms your address once.
 4. In **Settings → Music**, choose **Add a folder** or **Add a server**.
 
 The app looks for new versions when it starts and offers to install them. Every update is signed, and the app refuses any file whose signature does not match.
